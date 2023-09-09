@@ -17,10 +17,8 @@ Clicked - bool (Default to false) [Only for Buttons]
 `FUNCTIONS`
 You don't have to call these functions by their name, just function()
 
-This is the first function
 OnClick - Called once
 
-This is the second function
 CallBack - Updated consistently
 
 These are the current Elements that you can use
