@@ -35,7 +35,7 @@ InteractiveMenu.Button(N, X, Y, W, H, PALETTE, CLICKABLE, VISIBLE, TIP, DIRECT, 
 
 The Label is a display text object of your menu
 ```bash
-InteractiveMenu.Label(N, X, Y, W, H, TXT, SMALL, VISIBLE, CALLBACK)
+InteractiveMenu.Label(N, X, Y, TXT, SMALL, VISIBLE, CALLBACK)
 ```
 
 Ensure that your buttons and labels are within the Root
