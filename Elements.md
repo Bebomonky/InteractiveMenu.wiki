@@ -14,7 +14,7 @@ IsClickable - bool
 Clicked - bool (Default to false) [Only for Buttons]
 
 ```
-FUNCTIONS
+`FUNCTIONS`
 You don't have to call these functions by their name, just function()
 
 This is the first function
