@@ -13,6 +13,7 @@ Visible - bool
 IsClickable - bool
 Clicked - bool (Default to false) [Only for Buttons]
 
+```
 FUNCTIONS
 You don't have to call these functions by their name, just function()
 
@@ -21,7 +22,6 @@ OnClick - Called once
 
 This is the second function
 CallBack - Updated consistently
-```
 
 These are the current Elements that you can use
 
