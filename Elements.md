@@ -5,6 +5,7 @@ PosY - number
 Width - number
 Height - number
 PALETTE -- number (Palette Index)
+PALETTE2 -- Change Color on Hover [Only for Buttons]
 Text - string
 ToolTip - string
 DIRECT - string ("Up", "down", "left", "right" Anchoring your ToolTip)
@@ -28,9 +29,14 @@ The root is the frame of your menu
 InteractiveMenu.Root(N, X, Y, W, H, PALETTE, VISIBLE, Table)
 ```
 
+A box that can be used for a design of your menu
+```bash
+InteractiveMenu.Box(N, X, Y, W, H, PALETTE, VISIBLE)
+```
+
 The button is a clickable object of your menu
 ```bash
-InteractiveMenu.Button(N, X, Y, W, H, PALETTE, CLICKABLE, VISIBLE, TIP, DIRECT, SMALL, ONE_TIME_FUNCTION, CALLBACK)
+InteractiveMenu.Button(N, X, Y, W, H, PALETTE1, PALETTE2, CLICKABLE, VISIBLE, TIP, DIRECT, SMALL, ONE_TIME_FUNCTION, CALLBACK)
 ```
 
 The Label is a display text object of your menu
