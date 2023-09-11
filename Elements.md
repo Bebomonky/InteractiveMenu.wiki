@@ -71,5 +71,3 @@ To get the properties of your Element (Not the box) you can use
 if label.Visible then
 print("Hello I am Visible! :D")
 end
-
-If you decide to use table.insert be sure to call `InteractiveMenu.InitializeTable(self, menu)` to update your menu
