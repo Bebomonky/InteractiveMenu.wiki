@@ -64,4 +64,12 @@ You can also use this function to position anything on your screen
 Refer to Box Properties to get information about your Element
 https://wiki.datarealms.com/LuaDocs/Box
 
-`InteractiveBox[Name]`
+`local mybox = InteractiveMenu.GetBoxName(Name)`
+
+To get the properties of your Element (Not the box) you can use
+`local label = InteractiveMenu.GetChildName(self, menu, "MyLabel")`
+if label.Visible then
+print("Hello I am Visible! :D")
+end
+
+If you decide to use table.insert be sure to call `InteractiveMenu.InitializeTable(self, menu)` to update your menu
