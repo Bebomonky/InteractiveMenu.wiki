@@ -37,7 +37,7 @@ InteractiveMenu.Box(N, X, Y, W, H, PALETTE, VISIBLE)
 
 The button is a clickable object of your menu
 ```bash
-InteractiveMenu.Button(N, X, Y, W, H, PALETTE1, PALETTE2, CLICKABLE, VISIBLE, TIP, DIRECT, SMALL, ONE_TIME_FUNCTION, CALLBACK)
+InteractiveMenu.Button(N, X, Y, W, H, PALETTE1, PALETTE2, CLICKABLE, VISIBLE, TIP, DIRECT, SMALL, HOVER, ONE_TIME_FUNCTION, CALLBACK)
 ```
 
 The Label is a display text object of your menu
