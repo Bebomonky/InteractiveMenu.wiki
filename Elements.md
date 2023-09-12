@@ -10,6 +10,7 @@ Text - string
 ToolTip - string
 DIRECT - string ("Up", "down", "left", "right" Anchoring your ToolTip)
 isSmall - bool
+OnHover - bool
 Visible - bool
 IsClickable - bool
 Clicked - bool (Default to false) [Only for Buttons]
