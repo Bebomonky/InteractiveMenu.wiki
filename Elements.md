@@ -2,6 +2,10 @@
 Name - string
 PosX - number
 PosY - number
+X1 - TextPosX - number
+X2 - TextPosY - number
+Y1 - BoxPosX - number
+Y2 - BoxPosY - number
 Width - number
 Height - number
 PALETTE -- number (Palette Index)
@@ -42,7 +46,7 @@ InteractiveMenu.Button(N, X, Y, W, H, PALETTE1, PALETTE2, CLICKABLE, VISIBLE, TI
 
 The Label is a display text object of your menu
 ```bash
-InteractiveMenu.Label(N, X, Y, TXT, SMALL, VISIBLE, CALLBACK)
+InteractiveMenu.Label(N, X1, Y1, X2, Y2, W, H, TXT, SMALL, VISIBLE, CALLBACK)
 ```
 
 Ensure that your buttons and labels are within the Root
