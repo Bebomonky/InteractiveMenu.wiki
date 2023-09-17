@@ -63,7 +63,6 @@ Example:
 ```
 
 You can also use this function to position anything on your screen
-
 `InteractiveMenu.ScreenPos(self, X, Y)`
 
 You can use this function to get the screen of the player
