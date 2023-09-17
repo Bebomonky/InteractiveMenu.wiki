@@ -36,7 +36,7 @@ InteractiveMenu.Root(N, X, Y, W, H, PALETTE, VISIBLE, Table)
 
 A box that can be used for a design of your menu
 ```bash
-InteractiveMenu.Box(N, X, Y, W, H, PALETTE, VISIBLE)
+InteractiveMenu.Box(N, X, Y, W, H, PALETTE, VISIBLE, CALLBACK)
 ```
 
 The button is a clickable object of your menu
