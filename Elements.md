@@ -66,6 +66,9 @@ You can also use this function to position anything on your screen
 
 `InteractiveMenu.ScreenPos(self, X, Y)`
 
+You can use this function to get the screen of the player
+`InteractiveMenu.GetScreen(actor)`
+
 Refer to Box Properties to get information about your Element
 https://wiki.datarealms.com/LuaDocs/Box
 
