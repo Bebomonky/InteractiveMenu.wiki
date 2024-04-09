@@ -126,6 +126,11 @@ A standard progressbar that can be adjusted in size (and will always reach the e
 
 The progress bar works with fractions between 0 and 1 where 0 is 0% and 1 is 100%.
 
+Everytime you reopen the menu, the progress will reset
+
+
+(unless you have a ForceOpen and OneInstance set to true)
+
 ### Example Usage
 
 ```
