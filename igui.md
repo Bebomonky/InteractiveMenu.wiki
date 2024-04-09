@@ -56,3 +56,6 @@ if actor and IsActor(actor) then
 	end
 end
 ```
+This is how the CollectioBox looks
+
+![Cortex_Command_bJtpKUJwLb](https://github.com/Bebomonky/InteractiveMenu/assets/64169768/05c3372c-7487-463e-a49b-ce1d3b790442)
