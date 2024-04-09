@@ -1,3 +1,6 @@
+NOTE: I am not sure if this page still applies with the rewritten release. So uhhh use this with risk
+
+
 If you want your Cursor to be accurate, make sure that...
 It's at least within the box size (13 X 13 )
 It hits the Red Boxs displayed in the image below (It doesn't have to be 3 pixels wide to be detected, just so it's accurate visibility wise!)
