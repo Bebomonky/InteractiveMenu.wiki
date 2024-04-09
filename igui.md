@@ -1,5 +1,5 @@
 # NOTE
-In order to parent things, you might do it after you set the name of the element!
+In order to parent things, you have to do it after you set the name of the element!
 
 Elements cannot have the same name or one will overwrite the other!
 
